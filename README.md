@@ -1,4 +1,4 @@
-# Algo trading hackathon strategy
+# Algo trading strategy
 
 ## Idea
 Equal-weight blend of five signals, each position scaled by 1 / 60-day volatility:
